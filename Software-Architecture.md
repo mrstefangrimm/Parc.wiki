@@ -1,5 +1,3 @@
-# Parc Software Design
-
 ## Concepts
 
 The software architecture is a typical domain centric architecture. The the same domain model is used on different hardware platforms,  the ports-and-adapters architecture is ideal for this.

@@ -1,5 +1,3 @@
-# Dull Programming Guide
-
 This manual gives brief introduction to the Dull programming language. Dull is a new invention and this is currently all information there is.
 
 Dull is the programming language is used to program a Parc remote control. Dull is very limited an maybe it should not even be called programming language. It is called "dull" because it is very simple, simplistic, limited.

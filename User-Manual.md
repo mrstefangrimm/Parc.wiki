@@ -1,15 +1,4 @@
-# Parc User Manual
-
-You've built the device and you want to use it. This manual will help you to do so. As you will see,  it is easy and you have all the tools you need.
-
-
-
-Specs<=User manual
- 5 Function buttons and 4 modes and by that 20 programable keys
- Battery that last approximately 36 hours
- 4-bit PIN (personal identification number)
-
-
+This manual will you get started with your Parc remote control. As you will see,  it is easy and you have all the tools you need.
 
 ## Prerequisites
 
@@ -17,7 +6,15 @@ Specs<=User manual
 - A Serial terminal emulator
 - A MicroUSB cable
 
-You obviously need a Parc device with the installed firmware. Find out more on this instructable. Further you need a terminal emulator to communicate resp. program the device.  The [Arduino IDE](https://www.arduino.cc/en/software) comes with a terminal which they call "Serial Monitor". That is all you need. Of course you will need a USB cable.
+You obviously need a Parc device with the installed firmware. Find out more on [instructable.com](instuctable.com). Further you need a terminal emulator to communicate resp. program the device.  The [Arduino IDE](https://www.arduino.cc/en/software) comes with a terminal which they call "Serial Monitor". That is all you need. Of course you will need a USB cable.
+
+## Technical Specifications
+
+- 5 Function buttons and 4 modes and by that 20 programable keys
+
+- Battery that last approximately 36 hours
+
+- 4-bit PIN (personal identification number)
 
 ## Functions
 
@@ -128,8 +125,6 @@ I removed my personal data, otherwise this is how my Parc remote control is curr
 |          | 3 / D         | `{ 3 D: BC Volume-; }`                                       |
 |          | 3 / E         | `{ 3 E: BC Mute 1000; }`                                     |
 
-
-
 ## Security
 
 Two security measures are in place:
@@ -141,27 +136,15 @@ Two security measures are in place:
 
 The PIN is optional. Once you have set a PIN it is no longer optional. I recommend to use a PIN if some of your programs contain passwords.
 
-If someone uses a wrong PIN the device becomes unusable. It is not possible to unlock the device after that. A hardware reset is required and this deletes all the programs and the current PIN.
+When used with a wrong PIN the device becomes unusable. It is not possible to unlock the device after that. A hardware reset is required and this deletes all the programs and the current PIN.
 
 Here is how you set a PIN: `{ P N: 1 0 0 1 2; }`. The last number ("2") is the number of retries before the device locks.
 
-If a PIN is set and the 4 slide switches are set to zero, keypresses are ignored. By that you do not accidentally start programs (like the Smartphone in your pocket that is locked and the lock prevents from dialing a number).
+If a PIN is set and the 4 slide switches are set to zero, keypresses are ignored. By that you do not accidentally start programs (like the lock function of a Smartphone that prevents from dialing a number).
 
 
 
- you should define a PIN, so you have some security if you loose your device. If the "attacker" presses the function buttons and the PIN is incorrect, the device goes into error state. 
-
-If you've set a PIN and the code switches are all set to zero, keypresses are ignored.
-
-
-
-
-
-
-
-
-
-The protection is not very strong. But the chances are good that if someone takes your Parc remote control and presses on buttons a couple of times, the device is locked.
+The protection is not very strong. But the chances are good that if someone takes your Parc remote control and presses on buttons a couple of times, the device is locked and by that becomes unusable.
 
 
 
