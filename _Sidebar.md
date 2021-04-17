@@ -1,10 +1,9 @@
 **Table of Content**
 
-[ Home](https://github.com/mrstefangrimm/Parc/wiki/Home)
 [Home](Home)
 
-[User Manual](https://github.com/mrstefangrimm/Parc/wiki/User-Manual.md)
+[User Manual](User-Manual)
 
-[Programming Guide](https://github.com/mrstefangrimm/Parc/wiki/Dull-Programming-Guide.md)
+[Programming Guide](Dull-Programming-Guide)
 
-[Software Architecture](https://github.com/mrstefangrimm/Parc/wiki/Software-Architecture.md)
+[Software Architecture](Software-Architecture)
