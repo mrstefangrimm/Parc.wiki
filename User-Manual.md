@@ -6,7 +6,7 @@ This manual will you get started with your Parc remote control. As you will see,
 - A Serial terminal emulator
 - A MicroUSB cable
 
-You obviously need a Parc device with the installed firmware. Find out more on [instructable.com](instuctable.com). Further you need a terminal emulator to communicate resp. program the device.  The [Arduino IDE](https://www.arduino.cc/en/software) comes with a terminal which they call "Serial Monitor". That is all you need. Of course you will need a USB cable.
+You obviously need a Parc device with the installed firmware. Find out more on [instructable.com](https://www.instructables.com/Programmable-Arduino-Remote-Control/). Further you need a terminal emulator to communicate resp. program the device.  The [Arduino IDE](https://www.arduino.cc/en/software) comes with a terminal which they call "Serial Monitor". That is all you need. Of course you will need a USB cable.
 
 ## Technical Specifications
 
