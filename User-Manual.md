@@ -62,7 +62,7 @@ The Debugging port is writes debugging information to a second COM port. Debuggi
 
 # Programming
 
-At the end of this section is a list with examples. You may want to have a look at the [Programming Guide](./ProgrammingGuide.md) too. To program the Parc remote control, you connect the device with an USB cable to the PC and connect with a Terminal emulator to the COM port.
+At the end of this section is a list with examples. You may want to have a look at the [Programming Guide](Dull-Programming-Guide) too. To program the Parc remote control, you connect the device with an USB cable to the PC and connect with a Terminal emulator to the COM port.
 
 To write your first program, type in: `{ 0 A: UT "hello world"; }`. Open the notepad text editor and press the "A"  key on the Parc remote control with both mode switches in zero position; voilà. Not yet impressed? How about a program that opens the text editor first? Try: `{ 0 A: UK <Win>; W 1000; UT notepad; W 2000; UK <Enter>; W 1000; UT "hello world"; }` .
 
@@ -145,9 +145,3 @@ If a PIN is set and the 4 slide switches are set to zero, keypresses are ignored
 
 
 The protection is not very strong. But the chances are good that if someone takes your Parc remote control and presses on buttons a couple of times, the device is locked and by that becomes unusable.
-
-
-
-
-
-<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br />This work is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.
