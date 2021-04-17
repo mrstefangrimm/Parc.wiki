@@ -1,4 +1,4 @@
-Welcome to the Parc wiki! Parc stands for Programmable Arduino Remote Control. The [build Instructions on instuctable.com]() describe how to build a Parc remote control.
+Welcome to the Parc wiki! Parc stands for Programmable Arduino Remote Control. The [build Instructions on instuctable.com](https://www.instructables.com/Programmable-Arduino-Remote-Control/) describe how to build a Parc remote control.
 
 
 The Wiki covers:
