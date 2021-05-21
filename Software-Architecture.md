@@ -4,10 +4,10 @@ The software architecture is a typical domain centric architecture. The the same
 
 The hardware components are a keypad and a CPU board. The functionally for a Parc device is given by the domain model, the hardware can change and may supports only a subset of the functionality.
 
-| USB and BLE                                                  | USB Only                               |
-| ------------------------------------------------------------ | -------------------------------------- |
-| ![keypad](./Keypad.JPG) ![PCB keypad](./KeypadPcb.JPG) ![breadboard](./Breadboard.JPG) | ![breadboard UNO](./BreadboardUno.JPG) |
-| ![32u4BLE](./Adafruit32u4BLE.JPG)                            | ![Arduino](./ArduinoUno.JPG)           |
+| USB and BLE | USB Only | Simulator |
+| ----------- | -------- | --------- |
+| ![keypad](./Keypad.JPG) ![PCB keypad](./KeypadPcb.JPG) ![breadboard](./Breadboard.JPG) | ![breadboard UNO](./BreadboardUno.JPG) | ![simulator](./Simulator.JPG) |
+| ![32u4BLE](./Adafruit32u4BLE.JPG)                            | ![Arduino](./ArduinoUno.JPG)           | |
 
 
 
@@ -19,7 +19,7 @@ The hardware components are a keypad and a CPU board. The functionally for a Par
 
 ![component diagram](./ComponentDiagram.JPG)
 
-Because the small size of the project, some infrastructure code is in the ParbLib library. Core and infrastructure are the typical names. Here, the names are "Domain" and "Feather". 
+Because the small size of the project, some infrastructure code is in the ParcLib library. Core and infrastructure are the typical names. Here, the names are "Core" and "Feather". 
 
 Infrastructure code that is not shared between the ParcApp and the PcbParcApp as the keypad hardware implementation is in the ParcApp resp. PcbParcApp component. 
 
