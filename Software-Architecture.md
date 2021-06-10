@@ -358,3 +358,55 @@ Why? Every virtual method has a pointer (two bytes/one integer) in the virtual t
 - virtual void action(VirtualAction type, uint8_t& tick) = 0;
 
   => 2 bytes for the vtable + 1 byte for `type` + 2 bytes for `&tick` => 5 bytes per class => 10 * 5 = 50 bytes
+
+
+
+#### Reduce references  by using factories
+
+Instead of
+
+```C++
+template<class TLOGGER>
+class ProgramStepBleKeyboardText {
+public:
+  ProgramStepBleKeyboardText(TLOGGER& logger)
+    : _log(logger) { }
+  
+  void doTick(uint8_t tick) {
+    if (tick == 0) {
+      _log.print(F("BT "));
+      // ...
+      _log.println(F("Done"));
+    }
+  }
+private:
+  TLOGGER& _log;
+};
+
+SoftwareSerial logger(Usb_ORA, Usb_YEL);
+ProgramStepBleKeyboardText<SoftwareSerial> step(logger); 
+```
+
+Use
+
+```C++
+template<class TLOGGERFAC>
+class ProgramStepBleKeyboardText {
+public:
+  ProgramStepBleKeyboardText() { }
+  
+  void doTick(uint8_t tick) {
+    if (tick == 0) {
+      auto log = TLOGGERFAC::create();
+      log->print(F("BT "));
+      // ...
+      log->println(F("Done"));
+    }
+  }
+};
+
+SoftwareSerial logger(Usb_ORA, Usb_YEL);
+template<> SoftwareSerial& Factory<SoftwareSerial>::instance = logger;
+```
+
+Why? Every reference uses memory (two bytes/one integer). Given 50 objects, you save 100 bytes. 
