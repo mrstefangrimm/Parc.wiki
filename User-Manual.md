@@ -66,11 +66,11 @@ At the end of this section is a list with examples. You may want to have a look 
 
 To write your first program, type in: `{ 0 A: UT "hello world"; }`. Open the notepad text editor and press the "A"  key on the Parc remote control with both mode switches in zero position; voilà. Not yet impressed? How about a program that opens the text editor first? Try: `{ 0 A: UK <Win>; W 1000; UT notepad; W 2000; UK <Enter>; W 1000; UT "hello world"; }` .
 
-To modify a program, just write a new one and the old one is deleted. Lets say for mode/button 0/C you wrote: `{ 0 C: UT "hello wordl"; }`. Fix it by writing: `{ 0 C: UT "hello world"; }`. 
+To modify a program, just write a new one and the old one is replaced. Lets say for mode/button 0/C you wrote: `{ 0 C: UT "hello wordl"; }`. Fix it by writing: `{ 0 C: UT "hello world"; }`. 
 
 To delete a program, write a program without a program step (`{ 0 C: }`).
 
-The maximal possible length of a command is 30 characters. This is the longest possible command: `{ 0 C: UT "1234567890123456789012345"; }`, You can always increase the number in the Arduino program, but the memory is limited and you should avoid long text commands if possible.  
+The maximal possible length of a command is 30 characters. This is the longest possible command: `{ 0 C: UT "1234567890123456789012345"; }`, You can always increase the number in the program source code, but the memory is limited and you should avoid long text commands if possible.  
 
 Typing in a program in a Terminal emulator is cumbersome. Instead, you can write the programs in a text editor and copy-paste the code to the Terminal.
 
@@ -100,7 +100,7 @@ I am using a foreign keyboard on my Windows PC and the Parc device assumes it is
 
 `{ 0 C: UK -r2 <Win> <Space>; ... UK <Win> <Space>; }`
 
-`<Win> <Space>` changes the keyboard. with the "-r" modifier, `-r2 <Win><Space>`, it is pressed twice.
+`<Win> <Space>` changes the keyboard. with the "-r" modifier, `-r2 <Win><Space>`, it is pressed twice. That is just an example how to use the command.
 
 ###### Example programs
 
@@ -108,13 +108,13 @@ I removed my personal data, otherwise this is how my Parc remote control is curr
 
 | Name     | Mode / Button | Program                                                      |
 | -------- | ------------- | ------------------------------------------------------------ |
-| Home USB | 0 / A         | `{ 0 A: UK <Ctrl> <Alt> <Del>; W 2000; UT password; W 10000; UK <Win> <Space>; }` |
+| Home USB | 0 / A         | `{ 0 A: UK <Ctrl>; W 2000; UT password; W 1000; UK <Win> <Space>; UK <Enter>; }` |
 |          | 0 / B         | `{ 0 B: UK <Win> 'l'; }`                                     |
-| Home BLE | 1 / A         | `{ 1 A: BK <Ctrl> <Alt> <Del>; W 2000; BT password; W 1000; BK <Enter>; W 10000; BK <Win> <Space>; }` |
+| Home BLE | 1 / A         | `{ 1 A: BK <Ctrl>; W 2000; BT password; W 1000; BK <Win> <Space>; BK <Enter>; }` |
 |          | 1 / B         | `{ 1 B: BK <Win> 0xF; }`                                     |
 |          | 1 / C         | `{ 1 C: BK -r2 <Win> <Space>; W 1000; BK <Win>; W 1000; BT pwd-mgr; W 2000; BK <Enter>; W 5000; BT password; BK -r6 <Tab>; W 1000; BK <Enter>; BK <Win> <Space>; }` |
 |          | 1 / D         | `{ 1 D: BK -r2 <Win> <Space>; BK <Win>; W 1000; BT c:\parc\z; W 1000; BK <Enter>; W 8000; BK -r4 <Tab>; BT loginname; W 1000; BK <Tab>; BT password; BK <Win> <Space>; }` |
-| Work     | 2 / A         | `{ 2 A: UK <Ctrl> <Alt> <Del>; W 5000; UT password; }`       |
+| Work     | 2 / A         | `{ 2 A: UK <Ctrl>; W 5000; UT password; W 1000: UT <Enter>; W 10000; UK <Win> <Space>; }` |
 |          | 2 / B         | `{ 2 B: UK <Win> 'l'; }`                                     |
 |          | 2 / C         | `{ 2 C: UK <Win>; W 1000; UT time-mgmt-tool; W 2000; UK <Enter>; W 5000; UT login-name; UK <Tab>; UT password; UK <Tab>; W 5000; UK <Enter>; }` |
 |          | 2 / D         | `{ 2 D: UK <Win>; W 1000; UT "Work Tasks Website"; W 1000; UK <Enter>; }` |
