@@ -13,11 +13,11 @@ The hardware components are a keypad and a CPU board. The functionally for a Par
 
 ### Domain Model
 
-![domain model](./DomainModel.png)
+![domain model](./DomainModel.jpg)
 
 ### Components
 
-![component diagram](./ComponentDiagram.png)
+![component diagram](./ComponentDiagram.jpg)
 
 Because the small size of the project, some infrastructure code is in the ParcLib library. Core and infrastructure are the typical names. Here, the names are "Core" and "Feather". 
 
@@ -38,8 +38,6 @@ The term "Feather" may not be sufficient in future as a Adafruit Feather M0 Blue
 - ProgramStep: A abstract definition of a HID command such as a keypress or a BLE command (e.g. Mute).
 - Queues: A array of value objects which are modified and read by the active components.
 
-
-
 | Active Objects |
 | --- |
 | The abbreviation "Ao" (e.g. KeypadAo) stands for active object. By definition, active objects run in a separate thread and have one input queue. The term active object is also used together with run-to-completion (RTC), i.e. with threads. This project uses the RTC paradigm. |
@@ -48,7 +46,7 @@ The term "Feather" may not be sufficient in future as a Adafruit Feather M0 Blue
 
 The infrastructure implementations for the ParcApp. The PcbParcApp has a different implementation for the keypad but shares the implementations for the program steps.
 
-![Parc Design](./DesignModel-ParcApp.png)
+![Parc Design](./DesignModel-ParcApp.jpg)
 
 All yellow/orange colored classes are infrastructure. Also the ProgramStep implementations, which are not shown on the diagram, are infrastructure.
 
@@ -56,7 +54,7 @@ All yellow/orange colored classes are infrastructure. Also the ProgramStep imple
 
 
 
-![Queues](./Queues.png)
+![Queues](./Queues.jpg)
 
 
 
@@ -215,7 +213,7 @@ class KeypadAo : public Ao<KeypadAo<TLOGGER, TKEYPADHW>> {
 public:
   KeypadAo(RegisterData_t* registers, TLOGGER& logger, TKEYPADHW& keypadHw)
     : Ao_t(registers), _log(logger), _hw(keypadHw) {}
-  void checkRegisters() {
+  void run() {
     if (_hw.template pressed<KeyPadSwitch::Btn_A>()) {}
     else if (_hw.template pressed<KeyPadSwitch::Btn_B>()) {}
     else if (_hw.template pressed<KeyPadSwitch::Btn_C>()) {}
