@@ -13,11 +13,11 @@ The hardware components are a keypad and a CPU board. The functionally for a Par
 
 ### Domain Model
 
-![domain model](./DomainModel.JPG)
+![domain model](./DomainModel.png)
 
 ### Components
 
-![component diagram](./ComponentDiagram.JPG)
+![component diagram](./ComponentDiagram.png)
 
 Because the small size of the project, some infrastructure code is in the ParcLib library. Core and infrastructure are the typical names. Here, the names are "Core" and "Feather". 
 
@@ -36,15 +36,29 @@ The term "Feather" may not be sufficient in future as a Adafruit Feather M0 Blue
 
 - Program: A concrete series of program steps.
 - ProgramStep: A abstract definition of a HID command such as a keypress or a BLE command (e.g. Mute).
-- Registers: A array of value objects which are modified and read by the active components.
+- Queues: A array of value objects which are modified and read by the active components.
+
+
+
+| Active Objects |
+| --- |
+| The abbreviation "Ao" (e.g. KeypadAo) stands for active object. By definition, active objects run in a separate thread and have one input queue. The term active object is also used together with run-to-completion (RTC), i.e. with threads. This project uses the RTC paradigm. |
 
 ### ParcApp Detail Design
 
-The infrastructure implementations for the ParcApp. The PcbParcApp has a different implementation for the keypad but shared the implementations for the program steps.
+The infrastructure implementations for the ParcApp. The PcbParcApp has a different implementation for the keypad but shares the implementations for the program steps.
 
-![Parc Design](./DomainModel-ParcApp.JPG)
+![Parc Design](./DesignModel-ParcApp.png)
 
 All yellow/orange colored classes are infrastructure. Also the ProgramStep implementations, which are not shown on the diagram, are infrastructure.
+
+### Queues
+
+
+
+![Queues](./Queues.png)
+
+
 
 ## Best practices
 
